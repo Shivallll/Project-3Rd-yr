@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Gigs - Task's Assists</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Task's Assists</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="gigs.html">Explore</a></li>
+                    <li><a href="post-job.html">Post a Job</a></li>
+                    <li><a href="#">Messages</a></li>
+                    <li><a href="#">Sign In</a></li>
+                    <li><a href="#" class="btn-primary">Sign Up</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </header>
+
+    <!-- gigs-grid container remains -->
+<div class="gigs-grid" id="gigsGrid"></div>
+
+
+
+    <!-- Category Dropdown -->
+<div class="category-filter">
+    <label for="categoryFilter">Filter by Category: </label>
+    <select id="categoryFilter">
+        <option value="all">All</option>
+        <option value="graphic">Graphic Design</option>
+        <option value="web">Web Development</option>
+        <option value="marketing">Digital Marketing</option>
+    </select>
+</div>
+
+
+    <!-- Search Bar -->
+    <section class="search-section">
+        <div class="container">
+            <input type="text" id="gigSearch" placeholder="Search for gigs...">
+        </div>
+    </section>
+
+    <!-- Gigs Grid -->
+    <section class="gigs">
+        <div class="container">
+            <h2>Explore Gigs</h2>
+            <div class="gigs-grid" id="gigsGrid">
+                <!-- Sample Gig Cards -->
+                <div class="gig-card">
+                    <img src="images/freelancers/f1.jpg" alt="Graphic Design">
+                    <h3>Professional Logo Design</h3>
+                    <p>by Jane Doe</p>
+                    <span>$50</span>
+                </div>
+                <div class="gig-card">
+                    <img src="images/freelancers/f2.jpg" alt="Web Development">
+                    <h3>Build a Responsive Website</h3>
+                    <p>by John Smith</p>
+                    <span>$150</span>
+                </div>
+                <div class="gig-card">
+                    <img src="images/freelancers/f3.jpg" alt="Marketing">
+                    <h3>Social Media Marketing</h3>
+                    <p>by Mary Johnson</p>
+                    <span>$80</span>
+                </div>
+                <!-- More gigs can be added -->
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2025 Task's Assists. All rights reserved.</p>
+            <div class="socials">
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/search.js"></script>
+</body>
+</html>

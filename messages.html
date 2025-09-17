@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Messages - Task's Assists</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <div class="container nav-container">
+        <a href="index.html" class="logo">Task's Assists</a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="gigs.html">Explore</a></li>
+                <li><a href="post-job.html">Post a Job</a></li>
+                <li><a href="messages.html">Messages</a></li>
+                <li><a href="#" class="btn-primary">Sign Up</a></li>
+            </ul>
+        </nav>
+        <div class="hamburger"><span></span><span></span><span></span></div>
+    </div>
+</header>
+
+<!-- Messages Section -->
+<section class="messages-section">
+    <div class="container messages-container">
+        <!-- Users List -->
+        <div class="users-list">
+            <div class="user active">
+                <img src="images/freelancers/f1.jpg" alt="Jane">
+                <span>Jane Doe</span>
+            </div>
+            <div class="user">
+                <img src="images/freelancers/f2.jpg" alt="John">
+                <span>John Smith</span>
+            </div>
+        </div>
+
+        <!-- Chat Window -->
+        <div class="chat-window">
+            <div class="chat-messages" id="chatMessages">
+                <div class="message received">Hi! Are you available for a new logo design?</div>
+                <div class="message sent">Yes! I can start today.</div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="chatInput" placeholder="Type your message...">
+                <button id="sendBtn">Send</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container footer-container">
+        <p>&copy; 2025 Task's Assists. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+// Simple chat functionality
+const chatInput = document.getElementById('chatInput');
+const chatMessages = document.getElementById('chatMessages');
+const sendBtn = document.getElementById('sendBtn');
+
+sendBtn.addEventListener('click', () => {
+    const msg = chatInput.value.trim();
+    if(msg) {
+        const div = document.createElement('div');
+        div.classList.add('message', 'sent');
+        div.textContent = msg;
+        chatMessages.appendChild(div);
+        chatInput.value = '';
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+});
+</script>
+</body>
+</html>
